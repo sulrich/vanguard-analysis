@@ -3,5 +3,7 @@ __pycache__/
 *.pyc
 *.pyo
 .DS_Store
-data/OfxDownload.csv
 data/*.csv
+data/accounts.yaml
+data/*.csv
+**/.ipynb_checkpoints
