@@ -1,0 +1,32 @@
+# vanguard account configuration.
+# tax_advantaged: true means dividends/gains are sheltered from annual taxation.
+# type: rollover_ira | roth_ira | traditional_ira | brokerage | cash
+
+accounts:
+  "12345678":
+    label: JOHNDOE-TRAD-IRA
+    type: rollover_ira
+    owner: johndoe
+    tax_advantaged: true
+
+  "87654321":
+    label: JOINT-BRKG-ACCT
+    type: brokerage
+    owner: joint
+    tax_advantaged: false
+
+  "34512678":
+    label: JOINT-SAVINGS
+    type: cash
+    owner: joint
+    tax_advantaged: false
+
+  "67812345":
+    label: JANEDOE-TRAD-IRA
+    type: traditional_ira
+    owner: janedoe
+    tax_advantaged: true
+
+# positions with TTM yield >= this threshold are treated as dividend-generating.
+# expressed as a decimal (0.015 = 1.5%)
+dividend_threshold: 0.015
