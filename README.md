@@ -36,8 +36,7 @@ cp ~/Downloads/OfxDownload.csv data/
 uv run jupyter notebook
 ```
 
-open notebooks/01_holdings_overview.ipynb or
-notebooks/02_tax_location_analysis.ipynb.
+open `notebooks/01_holdings_overview.ipynb` or `notebooks/02_tax_location_analysis.ipynb`.
 
 to regenerate notebooks from source (e.g., after editing _notebook_gen.py):
 
